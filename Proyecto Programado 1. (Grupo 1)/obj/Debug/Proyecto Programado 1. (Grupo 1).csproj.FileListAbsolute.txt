@@ -1,0 +1,11 @@
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\bin\Debug\Proyecto_Programado_1._Grupo_1_.exe.config
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\bin\Debug\Proyecto_Programado_1._Grupo_1_.exe
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\bin\Debug\Proyecto_Programado_1._Grupo_1_.pdb
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto Programado 1. (Grupo 1).csproj.AssemblyReference.cache
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto_Programado_1._Grupo_1_.Properties.Resources.resources
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto Programado 1. (Grupo 1).csproj.GenerateResource.cache
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto Programado 1. (Grupo 1).csproj.CoreCompileInputs.cache
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto_Programado_1._Grupo_1_.exe
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto_Programado_1._Grupo_1_.pdb
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto_Programado_1._Grupo_1_.exe.config
+C:\Users\Densel\Documents\Sistemas Operativos\Proyectos Visual Studio\Proyecto Programado 1. (Grupo 1)\Proyecto Programado 1. (Grupo 1)\obj\Debug\Proyecto_Programado_1._Grupo_1_.Form_Edades.resources
